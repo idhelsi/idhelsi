@@ -69,3 +69,4 @@ Estudante de Análise e Desenvolvimento de Sistemas (ADS) em andamento, com foco
 
 - Portfólio: https://portifolio-ashen-sigma-86.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/douglas-peltier
+- E-mail: helsi_@hotmail.com
