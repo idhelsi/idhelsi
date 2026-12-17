@@ -6,8 +6,9 @@ Estudante de Análise e Desenvolvimento de Sistemas (ADS) em andamento, com foco
 
 ## Projetos em destaque
 
-- [e-commerce](https://github.com/idhelsi/e-commerce) — E-commerce em React com checkout intuitivo e responsivo, desenvolvido com Next.js, TypeScript, Tailwind CSS e Zustand.
-- [clone-twitter-frontend](https://github.com/idhelsi/clone-twitter-frontend) — Front-end simulado do Twitter para busca de tweets, desenvolvido com React, Next.js, TypeScript e Tailwind CSS.
+- [Portfólio](https://github.com/idhelsi/Portifolio) — Portfólio interativo de projetos GitHub usando Next.js e Tailwind CSS. [Ver demonstração](https://portifolio-ashen-sigma-86.vercel.app/)
+- [Projeto Pizza](https://github.com/idhelsi/projeto-pizza) — Aplicação web de pizzaria desenvolvida com React e TypeScript.
+- [Loja Giga Tech](https://github.com/idhelsi/Loja-giga-tech) — Loja virtual de tecnologia desenvolvida com React e TypeScript. [Ver demonstração](https://gigaatech.vercel.app)
 - [Briefing-Marca](https://github.com/idhelsi/Briefing-Marca) — Página de briefing de marca desenvolvida com TypeScript e Tailwind CSS. [Ver demonstração](https://briefing-marca.vercel.app)
 
 ## I code with
