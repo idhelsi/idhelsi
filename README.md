@@ -1,11 +1,14 @@
-<h1> Hey What's up?</h1>
+# Douglas Peltier
 
-<p> My name is Douglas and I'm a javascript developer and PHP</p>
+Estagiário de Desenvolvimento na Petrosoft, atuando com React, TypeScript e Liferay.
 
-## About me
+Estudante de Análise e Desenvolvimento de Sistemas (ADS) em andamento, com foco em desenvolvimento front-end e na construção de interfaces web responsivas e acessíveis.
 
-- Creating bugs since 2023
-- I'm currently learning english
+## Projetos em destaque
+
+- [e-commerce](https://github.com/idhelsi/e-commerce) — E-commerce em React com checkout intuitivo e responsivo, desenvolvido com Next.js, TypeScript, Tailwind CSS e Zustand.
+- [clone-twitter-frontend](https://github.com/idhelsi/clone-twitter-frontend) — Front-end simulado do Twitter para busca de tweets, desenvolvido com React, Next.js, TypeScript e Tailwind CSS.
+- [Briefing-Marca](https://github.com/idhelsi/Briefing-Marca) — Página de briefing de marca desenvolvida com TypeScript e Tailwind CSS. [Ver demonstração](https://briefing-marca.vercel.app)
 
 ## I code with
 
@@ -47,4 +50,21 @@
   <img align="left" title="MySql" alt="Mysql" width="40px" src="./assets/mysql.svg" />
 </a>
 
+<a href="https://www.liferay.com/" target="_blank">
+  <img align="left" title="Liferay" alt="Liferay" width="40px" src="https://www.vectorlogo.zone/logos/liferay/liferay-icon.svg" />
 </a>
+
+<a href="https://git-scm.com/" target="_blank">
+  <img align="left" title="Git" alt="Git" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" />
+</a>
+
+<a href="https://github.com/" target="_blank">
+  <img align="left" title="GitHub" alt="GitHub" width="40px" src="https://cdn.simpleicons.org/github/808080" />
+</a>
+
+<br clear="left" />
+
+## Links
+
+- Portfólio: https://portifolio-idhelsi.vercel.app
+- LinkedIn: https://www.linkedin.com/in/douglas-peltier-a982ba28b
